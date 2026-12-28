@@ -9,6 +9,11 @@
           "context": "architect_task"
         },
         {
+          "block": false,
+          "path": false,
+          "context": "files"
+        },
+        {
           "title": "# Source",
           "block": true,
           "path": true,
@@ -79,8 +84,7 @@
       "files": [
         "/home/atari-monk/atari-monk/project/commands/content/prompt/feature-factory/developer.md",
         "/home/atari-monk/atari-monk/project/commands/content/prompt/code-style/procedural.md",
-        "/home/atari-monk/atari-monk/project/commands/content/prompt/output/format.md",
-        "../docs/cpp-library-template/01-specification.md"
+        "/home/atari-monk/atari-monk/project/commands/content/prompt/output/format.md"
       ]
     },
     {
@@ -96,6 +100,22 @@
       "files": [
         "/home/atari-monk/atari-monk/project/commands/content/prompt/feature-factory/repair.md"
       ]
+    },
+    {
+      "name": "source",
+      "description": "Source.",
+      "files": [
+        "/home/atari-monk/atari-monk/project/cpp-library-template/examples/hello_world.cpp",
+        "/home/atari-monk/atari-monk/project/cpp-library-template/include/my_library/example/example.hpp",
+        "/home/atari-monk/atari-monk/project/cpp-library-template/src/example/example.cpp",
+        "/home/atari-monk/atari-monk/project/cpp-library-template/tests/test_main.cpp",
+        "/home/atari-monk/atari-monk/project/cpp-library-template/CMakeLists.txt"
+      ]
+    },
+    {
+      "name": "files",
+      "description": "Files.",
+      "files": ["../docs/create-new-library/01-description.md"]
     }
   ]
 }

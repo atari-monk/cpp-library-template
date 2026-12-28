@@ -2,8 +2,8 @@
 
 ## Completed
 
--
+- `C++ Library Template`
 
 ## Pending
 
-- `C++ Library Template`
+- `Create New Library`
