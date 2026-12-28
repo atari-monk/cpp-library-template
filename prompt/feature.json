@@ -1,0 +1,101 @@
+{
+  "prompts": [
+    {
+      "name": "architect",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "architect_task"
+        },
+        {
+          "title": "# Source",
+          "block": true,
+          "path": true,
+          "context": "source"
+        }
+      ]
+    },
+    {
+      "name": "developer",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "developer_task"
+        },
+        {
+          "title": "# Source",
+          "block": true,
+          "path": true,
+          "context": "source"
+        }
+      ]
+    },
+    {
+      "name": "inspector",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "inspector_task"
+        },
+        {
+          "title": "# Source",
+          "block": true,
+          "path": true,
+          "context": "source"
+        }
+      ]
+    },
+    {
+      "name": "repair",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "repair_task"
+        },
+        {
+          "title": "# Source",
+          "block": true,
+          "path": true,
+          "context": "source"
+        }
+      ]
+    }
+  ],
+  "contexts": [
+    {
+      "name": "architect_task",
+      "description": "",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/prompt/feature-factory/architect.md"
+      ]
+    },
+    {
+      "name": "developer_task",
+      "description": "",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/prompt/feature-factory/developer.md",
+        "/home/atari-monk/atari-monk/project/commands/content/prompt/code-style/procedural.md",
+        "/home/atari-monk/atari-monk/project/commands/content/prompt/output/format.md",
+        "../docs/cpp-library-template/01-specification.md"
+      ]
+    },
+    {
+      "name": "inspector_task",
+      "description": "",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/prompt/feature-factory/inspector.md"
+      ]
+    },
+    {
+      "name": "repair_task",
+      "description": "",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/prompt/feature-factory/repair.md"
+      ]
+    }
+  ]
+}

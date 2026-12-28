@@ -1,0 +1,9 @@
+{
+  "contexts": [
+    {
+      "name": "source",
+      "description": "Source.",
+      "files": ["../.gitignore"]
+    }
+  ]
+}
